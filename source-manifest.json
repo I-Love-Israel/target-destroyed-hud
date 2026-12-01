@@ -16,7 +16,7 @@
   },
   {
     "path": "build.gradle",
-    "sha256": "5c4f09d16b8ea10dff6880d2b328e9c9a44c9fc172197935ac8aefb364f85ca7",
+    "sha256": "3cfea3ae8bf526bc680acb03cf249d9be53ae053e32c6f761cabcf1adb2b201f",
     "bytes": 788
   },
   {
@@ -136,7 +136,7 @@
   },
   {
     "path": "metadata-26.3/fabric.mod.json",
-    "sha256": "1a36376861c466aefde24eb82f5ddb44998e2f82c0316cc70efc51b3cfe10627",
+    "sha256": "e3e47ce82c6b705b9862b171a36794107082ae12b75a8dcea72f423664491f7b",
     "bytes": 492
   },
   {

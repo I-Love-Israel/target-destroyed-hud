@@ -15,6 +15,11 @@
     "bytes": 3573
   },
   {
+    "path": "build.gradle",
+    "sha256": "5c4f09d16b8ea10dff6880d2b328e9c9a44c9fc172197935ac8aefb364f85ca7",
+    "bytes": 788
+  },
+  {
     "path": "build.ps1",
     "sha256": "8980c0fe38e0061698febe71b36cf322179e61fc4e4bab6a4a80fb365eb9ba5f",
     "bytes": 1305
@@ -113,6 +118,31 @@
     "path": "friend-1.21.4/src/test/java/CombatTrackerTest.java",
     "sha256": "0c372c6d76c14ac1c46526ac3f9bd8e8d8e58b3e953ef4af905389497883beae",
     "bytes": 2643
+  },
+  {
+    "path": "gradle/wrapper/gradle-wrapper.jar",
+    "sha256": "3b8a25775a69158b5ad2b1d17a80a88dc7b40a352a73eb27d06c612a7ce68e98",
+    "bytes": 48749
+  },
+  {
+    "path": "gradle/wrapper/gradle-wrapper.properties",
+    "sha256": "70839bbe38c101499b2c65ee26c17365e01daa5bef158aded54c661f966dcdf3",
+    "bytes": 281
+  },
+  {
+    "path": "gradlew.bat",
+    "sha256": "31ec098bd961c460b62875950c3eff5c8213bcb0bbde38d769b88512877fd21f",
+    "bytes": 4776
+  },
+  {
+    "path": "metadata-26.3/fabric.mod.json",
+    "sha256": "1a36376861c466aefde24eb82f5ddb44998e2f82c0316cc70efc51b3cfe10627",
+    "bytes": 492
+  },
+  {
+    "path": "settings.gradle",
+    "sha256": "48db88d205414116a65b81e5340c344fc028802459b1dd594f8e6a05dc3b92bd",
+    "bytes": 188
   },
   {
     "path": "src/main/java/dev/targethud/CombatTracker.java",
